@@ -13,6 +13,7 @@ To suggest a tool, read [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Git worktree and parallel session managers](#git-worktree-and-parallel-session-managers)
 - [Sandboxes, resource queues and execution guards](#sandboxes-resource-queues-and-execution-guards)
 - [Protocols, MCP bridges and task boards](#protocols-mcp-bridges-and-task-boards)
+- [Compatibility matrix](#compatibility-matrix)
 - [How I wire these together](#how-i-wire-these-together)
 
 ## Agent-to-agent delegation and cross-model review
@@ -59,6 +60,47 @@ To suggest a tool, read [CONTRIBUTING.md](CONTRIBUTING.md).
 - [CCPM](https://github.com/automazeio/ccpm): an agent skill that turns product specs into GitHub issues and runs agents in parallel git worktrees.
 - [MCP Agent Mail](https://github.com/Dicklesworthstone/mcp_agent_mail_rust): an MCP server that gives coding agents identities, inboxes, message threads, and advisory file leases.
 - [Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol): the specification for MCP, which many coding agents use to call outside tools and other agents.
+
+## Compatibility matrix
+
+The matrix lists each tool's supported agent CLIs, whether it documents a read-only review mode, and whether it says it runs on your machine. Each value comes from the tool's README. `+` means the README names more agents. `—` means the README does not mention the feature. `?` means the README is unclear. `N/A` means the column does not apply.
+
+A GitHub Action refreshes the Last commit column every Monday. If your tool's row is wrong, open a pull request to correct it.
+
+<!-- MATRIX:START -->
+| Tool | Category | CLIs supported | Read-only review | Runs locally | Last commit |
+| --- | --- | --- | --- | --- | --- |
+| [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc) | Delegation | Claude Code, Codex | Yes | Yes | 2026-07-08 |
+| [Gemini MCP Tool](https://github.com/jamubc/gemini-mcp-tool) | Delegation | Claude Code | — | ? | 2026-06-18 |
+| [PAL MCP](https://github.com/BeehiveInnovations/pal-mcp-server) | Delegation | Claude Code, Gemini CLI, Codex, Qwen Code, Cursor + | — | ? | 2025-12-15 |
+| [Roast](https://github.com/bluesky-social/roast) | Delegation | Claude Code (skill) | Yes | ? | 2026-12-18 |
+| [yoyo](https://github.com/sushilk1991/yoyo) | Delegation | Claude Code, Codex, Pi, any agent CLI | Yes | ? | 2026-12-07 |
+| [Agent of Empires](https://github.com/agent-of-empires/agent-of-empires) | Orchestrators | ? | — | Yes | 2026-12-18 |
+| [amux](https://github.com/mixpeek/amux) | Orchestrators | Claude Code, Codex, Gemini CLI, OpenCode | — | Yes | 2026-12-18 |
+| [CLI Agent Orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | Orchestrators | Claude Code, Codex, Cursor, Kiro +9 | — | Yes | 2026-12-18 |
+| [Claude Squad](https://github.com/smtg-ai/claude-squad) | Orchestrators | Claude Code, Codex, Gemini CLI, Aider | — | ? | 2026-11-13 |
+| [Gas Town](https://github.com/gastownhall/gastown) | Orchestrators | Claude Code, Copilot, Codex, Gemini + | — | ? | 2026-12-18 |
+| [herdr](https://github.com/herdrdev/herdr) | Orchestrators | Claude Code, Codex, Cursor, OpenCode, Grok + | — | ? | 2026-12-05 |
+| [NTM](https://github.com/Dicklesworthstone/ntm) | Orchestrators | Claude Code, Codex, Antigravity, Oh My Pi, Grok Build + | — | Yes | 2026-12-17 |
+| [CCManager](https://github.com/kbwo/ccmanager) | Worktrees | Claude Code, Gemini CLI, Codex, Cursor, Copilot +3 | — | ? | 2026-10-27 |
+| [cmux](https://github.com/craigsc/cmux) | Worktrees | Claude Code | — | ? | 2026-06-16 |
+| [Emdash Classic](https://github.com/generalaction/emdash) | Worktrees | Claude Code, Codex, OpenCode + | — | Yes | 2026-12-16 |
+| [Nimbalyst](https://github.com/nimbalyst/nimbalyst) | Worktrees | Codex, Claude Code, OpenCode, Copilot, Gemini | — | ? | 2026-12-17 |
+| [Paradev](https://github.com/ParadevAI/Paradev) | Worktrees | Any CLI agent | — | Yes | 2026-12-18 |
+| [workmux](https://github.com/raine/workmux) | Worktrees | Claude Code, Gemini CLI, Codex, Copilot, OpenCode +6 | — | ? | 2026-12-17 |
+| [Worktrunk](https://github.com/max-sixty/worktrunk) | Worktrees | ? | — | ? | 2026-12-18 |
+| [wtp](https://github.com/satococoa/wtp) | Worktrees | ? | — | ? | 2026-12-16 |
+| [baton](https://github.com/sushilk1991/baton) | Sandboxes | Claude Code, Codex, Cursor | — | Yes | 2026-11-13 |
+| [BoxLite](https://github.com/boxlite-ai/boxlite) | Sandboxes | ? | — | Yes | 2026-12-18 |
+| [Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard) | Sandboxes | Claude Code, Codex, Gemini CLI, Copilot, Cursor +9 | — | ? | 2026-12-18 |
+| [Microsandbox](https://github.com/superradcompany/microsandbox) | Sandboxes | Claude Code, Cursor, Codex, Gemini CLI, Copilot + | — | Yes | 2026-12-18 |
+| [Sandbox Runtime](https://github.com/anthropics/sandbox-runtime) | Sandboxes | Any command | — | ? | 2026-12-16 |
+| [Backlog.md](https://github.com/MrLesk/Backlog.md) | Boards | Claude Code, Codex, Kiro, Cursor, Gemini CLI, Copilot + | — | Yes | 2026-12-17 |
+| [Beads](https://github.com/gastownhall/beads) | Boards | Codex, Claude Code, Factory Droid, Cursor + | — | ? | 2026-12-18 |
+| [CCPM](https://github.com/automazeio/ccpm) | Boards | Claude Code, Codex, OpenCode, Factory, Amp, Cursor + | — | Yes | 2026-11-04 |
+| [MCP Agent Mail](https://github.com/Dicklesworthstone/mcp_agent_mail_rust) | Boards | Claude Code, Codex, Gemini CLI, Oh My Pi, Copilot + | — | ? | 2026-12-18 |
+| [Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | Boards | N/A | N/A | N/A | 2026-12-17 |
+<!-- MATRIX:END -->
 
 ## How I wire these together
 
