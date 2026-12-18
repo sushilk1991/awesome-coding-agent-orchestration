@@ -20,6 +20,7 @@ To suggest a tool, read [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc): an official OpenAI plugin that lets Claude Code send code reviews and delegated tasks to Codex.
 - [Gemini MCP Tool](https://github.com/jamubc/gemini-mcp-tool): an MCP server that lets an AI assistant call Google's Antigravity CLI (`agy`) for large-file and codebase analysis. It can still use Gemini CLI where that CLI is available.
 - [PAL MCP](https://github.com/BeehiveInnovations/pal-mcp-server): an MCP server, formerly Zen MCP, that lets a coding CLI call other model providers and spawn other agent CLIs as subagents.
+- [Orkas](https://github.com/Orkas-AI/Orkas): a desktop app that delegates coding and review to installed agents such as Claude Code and Codex. `(author's project)`
 - [Roast](https://github.com/bluesky-social/roast): a cross-model code reviewer. One model proposes defects in a git diff, and a second model confirms or refutes each claim.
 - [yoyo](https://github.com/sushilk1991/yoyo): a CLI that lets coding agents such as Claude Code, Codex, and Pi call, review, and cross-check each other. It is one Python file with no dependencies. `(maintainer's project)`
 
