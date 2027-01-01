@@ -6,6 +6,8 @@ Every entry is a working tool or protocol with a public repository. I maintain [
 
 To suggest a tool, read [CONTRIBUTING.md](CONTRIBUTING.md).
 
+Recently added: [weekly picks for 1 January 2027](weekly/2027-01-01.md).
+
 ## Contents
 
 - [Agent-to-agent delegation and cross-model review](#agent-to-agent-delegation-and-cross-model-review)
@@ -20,8 +22,10 @@ To suggest a tool, read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc): an official OpenAI plugin that lets Claude Code send code reviews and delegated tasks to Codex.
 - [Gemini MCP Tool](https://github.com/jamubc/gemini-mcp-tool): an MCP server that lets an AI assistant call Google's Antigravity CLI (`agy`) for large-file and codebase analysis. It can still use Gemini CLI where that CLI is available.
+- [Hatcher Relay](https://github.com/HatcherLabs/hatcher-relay): moves selected messages from one coding agent session into a new session in another agent, such as Claude Code, Codex, Cursor, Gemini CLI, or OpenCode. You review and edit the handoff before the new session starts.
 - [Orkas](https://github.com/Orkas-AI/Orkas): a desktop app that delegates coding and review to installed agents such as Claude Code and Codex. `(author's project)`
 - [PAL MCP](https://github.com/BeehiveInnovations/pal-mcp-server): an MCP server, formerly Zen MCP, that lets a coding CLI call other model providers and spawn other agent CLIs as subagents.
+- [pi-swarm](https://github.com/huggingface/pi-swarm): a Pi extension that splits a coding task across a coordinator, workers, and a verifier. The members hand off work on a local board, and each worker gets its own git worktree.
 - [Roast](https://github.com/bluesky-social/roast): a cross-model code reviewer. One model proposes defects in a git diff, and a second model confirms or refutes each claim.
 - [yoyo](https://github.com/sushilk1991/yoyo): a CLI that lets coding agents such as Claude Code, Codex, and Pi call, review, and cross-check each other. It is one Python file with no dependencies. `(maintainer's project)`
 
@@ -33,7 +37,9 @@ To suggest a tool, read [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Claude Squad](https://github.com/smtg-ai/claude-squad): a terminal app that manages several coding agents, such as Claude Code and Codex, and gives each task its own git workspace.
 - [Gas Town](https://github.com/gastownhall/gastown): a workspace manager for many coding agents that keeps work state in git-backed storage, with mailboxes and handoffs between agents.
 - [herdr](https://github.com/herdrdev/herdr): a terminal runtime that keeps agent sessions running after you detach. It marks each pane as working, blocked, or idle, and it lets agents spawn panes and prompt each other.
+- [Lair](https://github.com/elitekid/lair): a desktop app that runs installed coding agent CLIs, such as Codex and Claude Code, and keeps their conversations side by side in one window. It has split panes, git worktrees, and approvals.
 - [NTM](https://github.com/Dicklesworthstone/ntm): a Go control plane that starts and coordinates Claude, Codex, and other agents across tmux panes, with work triage and approvals.
+- [Spool](https://github.com/ashlrai/spool): a local software factory with a desktop app and a CLI. It gives coding agents a shared job queue, picks a worker for each job, checks the fix, and returns a git patch for review.
 
 ## Git worktree and parallel session managers
 
@@ -48,6 +54,7 @@ To suggest a tool, read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Sandboxes, resource queues and execution guards
 
+- [Agent Kit](https://github.com/digitalhustleexe-source/digital-hustle-agent-kit): checks the Git paths a coding agent changed against the files a task allows, and flags paths outside that scope before you stage the patch.
 - [baton](https://github.com/sushilk1991/baton): queues heavy jobs, such as browser renders, video encodes, and local ML, from every agent and terminal on one machine. `(maintainer's project)`
 - [BoxLite](https://github.com/boxlite-ai/boxlite): runs OCI images in micro-VMs that an agent can embed as a library, with no daemon.
 - [Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard): a hook that blocks destructive shell, git, and filesystem commands before a coding agent runs them.
@@ -73,7 +80,10 @@ A GitHub Action refreshes the Last commit column every Monday. If your tool's ro
 | --- | --- | --- | --- | --- | --- |
 | [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc) | Delegation | Claude Code, Codex | Yes | Yes | 2026-07-08 |
 | [Gemini MCP Tool](https://github.com/jamubc/gemini-mcp-tool) | Delegation | Claude Code | — | ? | 2026-06-18 |
+| [Hatcher Relay](https://github.com/HatcherLabs/hatcher-relay) | Delegation | Claude Code, Codex, Cursor, Gemini CLI, OpenCode | — | Yes | 2026-12-31 |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Delegation | Claude Code, Codex, OpenCode, OpenClaw, Hermes-Agent | — | Yes | 2026-12-31 |
 | [PAL MCP](https://github.com/BeehiveInnovations/pal-mcp-server) | Delegation | Claude Code, Gemini CLI, Codex, Qwen Code, Cursor + | — | ? | 2025-12-15 |
+| [pi-swarm](https://github.com/huggingface/pi-swarm) | Delegation | Pi | — | Yes | 2026-12-18 |
 | [Roast](https://github.com/bluesky-social/roast) | Delegation | Claude Code (skill) | Yes | ? | 2026-12-27 |
 | [yoyo](https://github.com/sushilk1991/yoyo) | Delegation | Claude Code, Codex, Pi, any agent CLI | Yes | ? | 2026-12-28 |
 | [Agent of Empires](https://github.com/agent-of-empires/agent-of-empires) | Orchestrators | ? | — | Yes | 2026-12-28 |
@@ -82,7 +92,9 @@ A GitHub Action refreshes the Last commit column every Monday. If your tool's ro
 | [Claude Squad](https://github.com/smtg-ai/claude-squad) | Orchestrators | Claude Code, Codex, Gemini CLI, Aider | — | ? | 2026-11-13 |
 | [Gas Town](https://github.com/gastownhall/gastown) | Orchestrators | Claude Code, Copilot, Codex, Gemini + | — | ? | 2026-12-18 |
 | [herdr](https://github.com/herdrdev/herdr) | Orchestrators | Claude Code, Codex, Cursor, OpenCode, Grok + | — | ? | 2026-12-05 |
+| [Lair](https://github.com/elitekid/lair) | Orchestrators | Codex, Claude Code, Grok, Antigravity | — | Yes | 2027-01-01 |
 | [NTM](https://github.com/Dicklesworthstone/ntm) | Orchestrators | Claude Code, Codex, Antigravity, Oh My Pi, Grok Build + | — | Yes | 2026-12-28 |
+| [Spool](https://github.com/ashlrai/spool) | Orchestrators | Claude Code, Codex, Antigravity, Devin, Grok Build + | — | Yes | 2027-01-01 |
 | [CCManager](https://github.com/kbwo/ccmanager) | Worktrees | Claude Code, Gemini CLI, Codex, Cursor, Copilot +3 | — | ? | 2026-12-26 |
 | [cmux](https://github.com/craigsc/cmux) | Worktrees | Claude Code | — | ? | 2026-06-16 |
 | [Emdash Classic](https://github.com/generalaction/emdash) | Worktrees | Claude Code, Codex, OpenCode + | — | Yes | 2026-12-28 |
@@ -91,6 +103,7 @@ A GitHub Action refreshes the Last commit column every Monday. If your tool's ro
 | [workmux](https://github.com/raine/workmux) | Worktrees | Claude Code, Gemini CLI, Codex, Copilot, OpenCode +6 | — | ? | 2026-12-27 |
 | [Worktrunk](https://github.com/max-sixty/worktrunk) | Worktrees | ? | — | ? | 2026-12-28 |
 | [wtp](https://github.com/satococoa/wtp) | Worktrees | ? | — | ? | 2026-12-16 |
+| [Agent Kit](https://github.com/digitalhustleexe-source/digital-hustle-agent-kit) | Sandboxes | Any coding agent | — | Yes | 2026-12-31 |
 | [baton](https://github.com/sushilk1991/baton) | Sandboxes | Claude Code, Codex, Cursor | — | Yes | 2026-12-25 |
 | [BoxLite](https://github.com/boxlite-ai/boxlite) | Sandboxes | ? | — | Yes | 2026-12-28 |
 | [Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard) | Sandboxes | Claude Code, Codex, Gemini CLI, Copilot, Cursor +9 | — | ? | 2026-12-27 |
