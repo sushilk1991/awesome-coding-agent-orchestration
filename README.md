@@ -63,6 +63,7 @@ Recently added: [weekly picks for 1 January 2027](weekly/2027-01-01.md).
 
 ## Protocols, MCP bridges and task boards
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat): shared MCP chat rooms, read-cursor sync, and mention wakeups across Claude Code, Codex, Antigravity, Cursor, OpenClaw, and Hermes, with a local Electron SQLite hub. `(author's project)`
 - [Backlog.md](https://github.com/MrLesk/Backlog.md): keeps a project board as Markdown files in the repo, with a CLI that humans and agents share.
 - [Beads](https://github.com/gastownhall/beads): a distributed issue tracker for coding agents that stores tasks as a dependency graph, so agents can find work that is ready to claim.
 - [CCPM](https://github.com/automazeio/ccpm): an agent skill that turns product specs into GitHub issues and runs agents in parallel git worktrees.
@@ -109,6 +110,7 @@ A GitHub Action refreshes the Last commit column every Monday. If your tool's ro
 | [Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard) | Sandboxes | Claude Code, Codex, Gemini CLI, Copilot, Cursor +9 | — | ? | 2026-12-27 |
 | [Microsandbox](https://github.com/superradcompany/microsandbox) | Sandboxes | Claude Code, Cursor, Codex, Gemini CLI, Copilot + | — | Yes | 2026-12-24 |
 | [Sandbox Runtime](https://github.com/anthropics/sandbox-runtime) | Sandboxes | Any command | — | ? | 2026-12-23 |
+| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | Boards | Claude Code, Codex, Cursor, OpenClaw, Hermes + | — | Yes | 2027-01-02 |
 | [Backlog.md](https://github.com/MrLesk/Backlog.md) | Boards | Claude Code, Codex, Kiro, Cursor, Gemini CLI, Copilot + | — | Yes | 2026-12-27 |
 | [Beads](https://github.com/gastownhall/beads) | Boards | Codex, Claude Code, Factory Droid, Cursor + | — | ? | 2026-12-28 |
 | [CCPM](https://github.com/automazeio/ccpm) | Boards | Claude Code, Codex, OpenCode, Factory, Amp, Cursor + | — | Yes | 2026-11-04 |
